@@ -1,0 +1,11 @@
+# dsh-serving-order · 上菜顺序
+
+## 工具
+
+- `serving_order`：上菜顺序：按参数返回家庭聚餐待客方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-serving-order
+```
